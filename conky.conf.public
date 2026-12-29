@@ -31,7 +31,7 @@ conky.config = {
 -- 
 	alignment = 'bottom_right',
 	gap_x = 9,
-	gap_y = 9,
+	gap_y = 36,
 -- 
 	default_bar_width = 150, default_bar_height = 3,
 
