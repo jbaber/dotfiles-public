@@ -1,3 +1,7 @@
+# To include add
+# source /path/to/.ratpoison.public
+# to $HOME/.ratpoisonrc
+
 ############
 # Settings #
 ############
