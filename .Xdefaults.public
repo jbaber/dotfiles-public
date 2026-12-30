@@ -1,5 +1,5 @@
 /* To include this file, 
-*  #include "<path-to-this-file>" in $HOME/.Xdefaults */
+*  #include "<absolute-path-to-this-file-no-$HOME-real-absolute-path>" in $HOME/.Xdefaults */
 
 ! special
 *.foreground:   #ff00ff
