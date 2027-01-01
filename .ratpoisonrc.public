@@ -30,6 +30,9 @@ exec numlockx on &
 # For time and battery painted directly on root window
 exec conky --config=$HOME/conky.conf.public &
 
+# Config for xterm
+exec xrdb -merge .Xdefaults
+
 ###########
 # Aliases #
 ###########
